@@ -1,0 +1,8 @@
+HYG 4.1: David Nash, Astronexus. https://github.com/astronexus/HYG-Database/tree/main/hyg
+OpenNGC: Mattia Verga. https://github.com/mattiaverga/OpenNGC
+stars.json and dsos.json are filtered, renamed, converted to JSON; coordinate units hours/degrees.
+Both adaptations remain licensed under CC BY-SA 4.0: https://creativecommons.org/licenses/by-sa/4.0/
+Constellation lines and names from Olaf Frohn, https://github.com/ofrohn/d3-celestial (see D3-LICENSE.txt).
+Planet and lunar art: Solar System Scope https://www.solarsystemscope.com/textures/ (CC BY 4.0 https://creativecommons.org/licenses/by/4.0/), cropped, shaded and projected.
+Milky Way: NASA Scientific Visualization Studio, Ernie Wright, Gaia DR2 / ESA. https://science.nasa.gov/svs/deep-star-maps-2020/ Reduced, tone-mapped, reprojected from J2000.
+
