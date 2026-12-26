@@ -1,6 +1,7 @@
 HYG 4.1: David Nash, Astronexus. https://github.com/astronexus/HYG-Database/tree/main/hyg
 OpenNGC: Mattia Verga. https://github.com/mattiaverga/OpenNGC
 stars.json, faint.json and dsos.json are filtered, renamed, converted to JSON; coordinate units hours/degrees. NGC 5866 is shown under M102 per NASA's Hubble catalog.
+Profiles: HYG distances in pc exclude sentinel values; OpenNGC surface brightness is in the B band. Distances and paraphrased Messier notes from NASA Science / Hubble, where available: https://science.nasa.gov/mission/hubble/science/explore-the-night-sky/hubble-messier-catalog/ (individual source URLs in each profile).
 Lunar surface: NASA Goddard Scientific Visualization Studio, LROC (NASA/GSFC/Arizona State University), https://science.nasa.gov/svs/cgi-moon-kit/ . Grayscale WebP conversion.
 deep-0 to deep-17: AI-illustrated category icons. Not survey photographs or visual predictions.
 The HYG and OpenNGC adaptations remain licensed under CC BY-SA 4.0: https://creativecommons.org/licenses/by-sa/4.0/
